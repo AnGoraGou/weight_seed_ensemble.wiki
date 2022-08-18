@@ -1,3 +1,4 @@
 Welcome to the weight_seed_ensemble wiki!
 
 For implementation of a ensemble method in deep learning we need to have more than one member models. Let us say number of member models is N. One thing we need to know is that the N models should be as different as it can be  from each other to maintain diversity among the models, which provides the ensemble a much richer solution space. We can generate N numbers of member models by N numbers of training( from scratch), with N different random seeds.
+PyTorch library has been used for the purpose of making the model, and cifar 10 has been used as dataset.
